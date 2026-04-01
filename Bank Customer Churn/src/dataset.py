@@ -2,10 +2,10 @@ import torch
 from torch.utils.data import Dataset
 
 
-def churn_dataset(Dataset):
+class churn_dataset(Dataset):
     def __init__(self,X,y):
         self.X = torch.tensor(X,dtype= torch.float32) # features
-        self.y = torch.tensor(y,dtype= torch.long) # labels
+        self.y = torch.tensor(y,dtype= torch.float32) # labels
 
     def __len__(self):
         return len(self.X)
